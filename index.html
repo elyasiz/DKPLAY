@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Main game edukasi DIGIKIDZ bersama DIGI, TOBI, JENO, dan KIBO. Pilih permainan Little Creator Level 1 sampai Level 7.">
+  <title>DK PLAY · Game edukasi DIGIKIDZ</title>
+  <link rel="icon" href="assets/dk-play-icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="playground.css">
+  <link rel="stylesheet" href="games.css">
+  <link rel="stylesheet" href="bubbles.css">
+  <link rel="stylesheet" href="shapes.css">
+  <link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="picnic.css">
+  <link rel="stylesheet" href="syllables.css">
+  <link rel="stylesheet" href="courier.css">
+  <link rel="stylesheet" href="canteen.css">
+  <link rel="stylesheet" href="animation.css">
+  <link rel="stylesheet" href="bridge.css">
+  <link rel="stylesheet" href="sorter.css">
+  <link rel="stylesheet" href="matching.css">
+  <link rel="stylesheet" href="brand.css">
+  <script defer src="messages.js"></script>
+  <script defer src="language.js"></script>
+  <script defer src="clips.js"></script>
+  <script defer src="voice.js"></script>
+  <script defer src="common.js"></script>
+  <script defer src="games.js"></script>
+  <script defer src="game-fullscreen.js"></script>
+  <script defer src="bubbles.js"></script>
+  <script defer src="syllables.js"></script>
+  <script defer src="picnic.js"></script>
+  <script defer src="robot.js"></script>
+  <script defer src="jeno-models.js"></script>
+  <script defer src="shapes.js"></script>
+  <script defer src="activities-more.js"></script>
+  <script defer src="courier.js"></script>
+  <script defer src="canteen.js"></script>
+  <script defer src="animation.js"></script>
+  <script defer src="bridge.js"></script>
+  <script defer src="matching.js"></script>
+  <script defer src="catalog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <header class="top"><div class="wrap header-inner">
+    <a href="#" class="wordmark" aria-label="DK Play, beranda"><img src="assets/dk-play-logo.webp" width="920" height="279" alt="DK Play"></a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#" id="nav-home"><span data-icon="home"></span>Beranda</a>
+      <a href="#favorit" id="nav-fav"><span data-icon="heart"></span>Favorit<span id="fav-count" hidden></span></a>
+    </nav>
+    <div class="header-tools"><label class="search-box"><span data-icon="search"></span><input type="search" id="search" aria-label="Cari game" placeholder="Cari game..."></label>
+      <label class="language-choice"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></span><select data-language translate="no" aria-label="Bahasa / Language"><option value="id" lang="id">Indonesia</option><option value="en" lang="en">English</option></select></label>
+      <button id="sound" class="round-action" aria-label="Matikan suara" title="Matikan suara"></button>
+    </div>
+  </div></header>
+  <main id="main" class="wrap" tabindex="-1">
+    <div id="home-view">
+      <section id="featured" aria-labelledby="park-title">
+        <div class="park-heading">
+          <h1 id="park-title" tabindex="-1">Hari ini mau main <em>sama siapa?</em></h1>
+          <button class="level-switch" data-level-switch type="button" aria-controls="grade-section" aria-expanded="false"><span data-icon="grade"></span><span class="level-label">Pilih level</span><span data-icon="chevron"></span></button>
+        </div>
+        <div class="world-map" id="world-map" role="group" aria-label="Pilih dunia maskot"></div>
+      </section>
+      <section class="grades park-grades" id="grade-section" aria-labelledby="grade-title" hidden>
+        <h2 id="grade-title">Pilih level Little Creator</h2><div id="grades" class="grade-list"></div>
+      </section>
+      <section id="collection" class="collection" aria-labelledby="catalog-title">
+        <div class="section-head"><div><span class="collection-mark" id="collection-icon"></span><h2 id="catalog-title" tabindex="-1">Jelajahi game</h2></div>
+          <div class="park-filters">
+          <button type="button" id="all-worlds" class="world-return" hidden><span data-icon="grid"></span>Semua dunia</button>
+          <button class="level-switch" id="collection-level" data-level-switch type="button" aria-controls="grade-section" aria-expanded="false" hidden><span data-icon="grade"></span><span class="level-label">Pilih level</span></button>
+          <label class="topic-control"><span data-icon="sliders"></span><select id="topic" aria-label="Filter topik"><option value="">Semua topik</option></select><span data-icon="chevron"></span></label>
+          </div>
+        </div>
+        <div id="catalog" class="game-grid"></div>
+        <p class="sr-only" id="result-status" aria-live="polite"></p>
+      </section>
+    </div>
+    <section id="game-view" class="game-view" hidden aria-label="Area permainan"></section>
+  </main>
+  <footer class="foot"><div class="wrap"><img src="assets/digikidz.webp" alt="DIGIKIDZ"><img class="foot-brand" src="assets/dk-play-logo.webp" width="920" height="279" alt="DK Play"></div></footer>
+</body>
+</html>
